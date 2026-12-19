@@ -36,7 +36,7 @@
     {
       "id": "winter-sale",
       "text": "itch Winter Sale: 18 packs, all for $6.50 \u2014 ends Jan 5.",
-      "url": "https://garebearproductionz.itch.io/"
+      "url": "https://itch.io/s/233015/winter-sale-2026"
     },
     {
       "id": "geometric-relic-ciphers",
@@ -46,7 +46,7 @@
     {
       "id": "void-relic-gate",
       "text": "Void Relic Gate \u2014 $2.50 on itch.io.",
-      "url": "https://garebearproductionz.itch.io/"
+      "url": "https://garebearproductionz.itch.io/void-relic-gate"
     },
     {
       "id": "stone-throne",
@@ -66,7 +66,7 @@
     {
       "id": "lucid",
       "text": "Lucid Terminal \u2014 synth-first platform, LuciferAI built in.",
-      "url": "https://garebear99.github.io/"
+      "url": "https://github.com/GareBear99/lucid-terminal"
     }
   ],
   "notes": "google_enabled stays false until AdSense approval lands. Component never injects the Google script itself; allowed surfaces rely on the script already on the page (Auto ads / existing slot) and the house footer yields to it. Forbidden surfaces never load Google. network_enabled stays false until written network approval."
