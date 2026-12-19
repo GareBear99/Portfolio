@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "google_enabled": false,
+  "network_enabled": false,
+  "footer": {
+    "height_px": 80,
+    "show_after_seconds": 10,
+    "reopen_after_close_seconds": 120,
+    "rotation_seconds": 30,
+    "z_index": 9998
+  },
+  "surfaces": {
+    "root": {
+      "adsense": "allowed"
+    },
+    "hub": {
+      "adsense": "allowed"
+    },
+    "gatorrent": {
+      "adsense": "allowed"
+    },
+    "admension": {
+      "adsense": "forbidden"
+    },
+    "vallis": {
+      "adsense": "forbidden"
+    },
+    "portfolio": {
+      "adsense": "forbidden"
+    },
+    "slushai": {
+      "adsense": "forbidden"
+    }
+  },
+  "creatives": [
+    {
+      "id": "winter-sale",
+      "text": "itch Winter Sale: 18 packs, all for $6.50 \u2014 ends Jan 5.",
+      "url": "https://garebearproductionz.itch.io/"
+    },
+    {
+      "id": "geometric-relic-ciphers",
+      "text": "Geometric Relic Ciphers \u2014 $1 on itch.io.",
+      "url": "https://garebearproductionz.itch.io/geometric-relic-ciphers"
+    },
+    {
+      "id": "void-relic-gate",
+      "text": "Void Relic Gate \u2014 $2.50 on itch.io.",
+      "url": "https://garebearproductionz.itch.io/"
+    },
+    {
+      "id": "stone-throne",
+      "text": "Stone Throne \u2014 free on itch.io.",
+      "url": "https://garebearproductionz.itch.io/stone-throne"
+    },
+    {
+      "id": "hub-plugins",
+      "text": "FreeEQ8 and more plugins at TizWildin Entertainment HUB.",
+      "url": "https://garebear99.github.io/TizWildinEntertainmentHUB/"
+    },
+    {
+      "id": "gatorrent",
+      "text": "Gatorrent pool: share 2% of verified bandwidth, earn eggs in-platform.",
+      "url": "https://garebear99.github.io/Gatorrent/"
+    },
+    {
+      "id": "lucid",
+      "text": "Lucid Terminal \u2014 synth-first platform, LuciferAI built in.",
+      "url": "https://garebear99.github.io/"
+    }
+  ],
+  "notes": "google_enabled stays false until AdSense approval lands. Component never injects the Google script itself; allowed surfaces rely on the script already on the page (Auto ads / existing slot) and the house footer yields to it. Forbidden surfaces never load Google. network_enabled stays false until written network approval."
+}
