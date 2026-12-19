@@ -65,8 +65,8 @@
     },
     {
       "id": "lucid",
-      "text": "Lucid Terminal \u2014 synth-first platform, LuciferAI built in.",
-      "url": "https://github.com/GareBear99/lucid-terminal"
+      "text": "Lucid Terminal \u2014 LuciferAI built in.",
+      "url": "https://garebear99.github.io/lucid-terminal/"
     }
   ],
   "notes": "google_enabled stays false until AdSense approval lands. Component never injects the Google script itself; allowed surfaces rely on the script already on the page (Auto ads / existing slot) and the house footer yields to it. Forbidden surfaces never load Google. network_enabled stays false until written network approval."
